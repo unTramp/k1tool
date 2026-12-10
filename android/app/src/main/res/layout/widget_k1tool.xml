@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Виджет K1TOOL. Цвета — @color/widget_* (днём и ночью свои): лаунчер
+     берёт их по теме устройства. K1ToolWidgetProvider задаёт тексты, цвета
+     статусов и видимость (правая колонка — только в широком виджете).
+     tools:text — пример для превью в галерее (widget_k1tool_preview.xml). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:orientation="horizontal"
+    android:padding="@dimen/widget_padding">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/widget_brand"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-black"
+                android:letterSpacing="0.04"
+                android:text="@string/widget_name"
+                android:textColor="@color/widget_accent"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/widget_demo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/widget_warning"
+                android:textSize="9sp"
+                android:visibility="gone"
+                tools:text="DEMO" />
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/widget_stale"
+                android:layout_width="11dp"
+                android:layout_height="11dp"
+                android:layout_marginEnd="2dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_widget_stale"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/widget_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFeatureSettings="tnum"
+                android:maxLines="1"
+                android:textColor="@color/widget_text_tertiary"
+                android:textSize="10sp"
+                tools:text="14:20" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/widget_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/widget_sign_in"
+            android:textColor="@color/widget_text_secondary"
+            android:textSize="13sp" />
+
+        <!-- Баланс сразу под шапкой, доход и аппараты — внизу. Середину
+             узкого виджета занимает график за 30 дней; в широком он справа,
+             а здесь остаётся пустое место (INVISIBLE). -->
+        <LinearLayout
+            android:id="@+id/widget_data"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/widget_balance_label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:textColor="@color/widget_text_secondary"
+                android:textSize="11sp"
+                tools:text="Total balance" />
+
+            <TextView
+                android:id="@+id/widget_balance"
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:autoSizeMaxTextSize="30sp"
+                android:autoSizeMinTextSize="14sp"
+                android:autoSizeTextType="uniform"
+                android:fontFamily="sans-serif-black"
+                android:fontFeatureSettings="tnum"
+                android:maxLines="1"
+                android:textColor="@color/widget_text_primary"
+                android:textSize="28sp"
+                tools:targetApi="o"
+                tools:text="$1 284.50" />
+
+            <ImageView
+                android:id="@+id/widget_trend_small"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginVertical="6dp"
+                android:layout_weight="1"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:visibility="invisible" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/widget_day_icon"
+                    android:layout_width="13dp"
+                    android:layout_height="13dp"
+                    android:layout_marginEnd="3dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_widget_trend_up"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/widget_day"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:fontFeatureSettings="tnum"
+                    android:maxLines="1"
+                    android:textColor="@color/widget_text_primary"
+                    android:textSize="13sp"
+                    tools:text="+$42.18" />
+
+                <TextView
+                    android:id="@+id/widget_day_label"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@color/widget_text_secondary"
+                    android:textSize="11sp"
+                    tools:text="Last 24 hours" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/widget_workers_icon"
+                    android:layout_width="13dp"
+                    android:layout_height="13dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_widget_workers_ok" />
+
+                <TextView
+                    android:id="@+id/widget_workers_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:fontFeatureSettings="tnum"
+                    android:textColor="@color/widget_text_primary"
+                    android:textSize="12sp"
+                    tools:text="10/10" />
+
+                <TextView
+                    android:id="@+id/widget_workers_label"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@color/widget_text_secondary"
+                    android:textSize="11sp"
+                    tools:text="Workers" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_side"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="14dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="true"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/widget_month_label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:textColor="@color/widget_text_secondary"
+                android:textSize="11sp"
+                tools:text="30 days" />
+
+            <TextView
+                android:id="@+id/widget_month"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:fontFeatureSettings="tnum"
+                android:maxLines="1"
+                android:textColor="@color/widget_text_primary"
+                android:textSize="13sp"
+                tools:text="$1 096.30" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/widget_trend"
+            android:layout_width="match_parent"
+            android:layout_height="34dp"
+            android:layout_marginTop="4dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitXY"
+            android:visibility="gone" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:id="@+id/widget_coin1"
+            style="@style/WidgetCoinRow">
+
+            <TextView
+                android:id="@+id/widget_coin1_symbol"
+                style="@style/WidgetCoinSymbol"
+                tools:text="KAS" />
+
+            <TextView
+                android:id="@+id/widget_coin1_value"
+                style="@style/WidgetCoinValue"
+                tools:text="$612.40" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/widget_coin2"
+            style="@style/WidgetCoinRow">
+
+            <TextView
+                android:id="@+id/widget_coin2_symbol"
+                style="@style/WidgetCoinSymbol"
+                tools:text="ETC" />
+
+            <TextView
+                android:id="@+id/widget_coin2_value"
+                style="@style/WidgetCoinValue"
+                tools:text="$388.15" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/widget_coin3"
+            style="@style/WidgetCoinRow">
+
+            <TextView
+                android:id="@+id/widget_coin3_symbol"
+                style="@style/WidgetCoinSymbol"
+                tools:text="ERG" />
+
+            <TextView
+                android:id="@+id/widget_coin3_value"
+                style="@style/WidgetCoinValue"
+                tools:text="$201.92" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

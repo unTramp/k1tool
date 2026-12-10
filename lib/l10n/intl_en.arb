@@ -1,0 +1,487 @@
+{
+  "settings": "Settings",
+  "submit": "Submit",
+  "enter_wallet": "Enter your Kr_wallet",
+  "total_paid": "Total paid",
+  "estimated_daily": "Est. per day",
+  "workers": "Workers",
+  "hashrate": "Hashrate",
+  "hashrate_24": "24 hours",
+  "current_hashrate": "Current",
+  "average_hashrate": "Average",
+  "net_difficulty": "Network difficulty",
+  "miners_online": "Miners online",
+  "time": "Time",
+  "privacy_message_first": "By clicking the “Submit” button, you accept the ",
+  "terms_conditions_privacy": "Terms, conditions and Privacy policy",
+  "pool_hashrate": "Pool hashrate",
+  "documents": "Documents",
+  "account_change": "Change an account",
+  "join_the_community": "Join the community",
+  "rate_app": "Rate the app",
+  "about_developer": "About the developer",
+  "about_developer_text": "Happy mining, friends! ⛏ Besides K1TOOL, I make music, with new content coming soon. If you're curious, I'd be glad to see you!",
+  "app_version": "App version: {version}",
+  "new_badge": "new",
+  "dont_have_account": "Don't have an account? ",
+  "sign_up_now": "Sign up now",
+  "portfolio": "Portfolio",
+  "earned_24h": "Last 24 hours",
+  "coins": "Coins",
+  "pending": "Pending",
+  "immature": "Unconfirmed",
+  "period_1h": "1 hour",
+  "period_12h": "12 hours",
+  "period_24h": "24 hours",
+  "period_today": "Today",
+  "period_yesterday": "Yesterday",
+  "period_7d": "7 days",
+  "period_30d": "30 days",
+  "daily_earnings": "Daily earnings",
+  "block": "Block",
+  "luck": "Luck",
+  "show_more": "Show more",
+  "pool": "Pool",
+  "pool_fee": "Fee",
+  "reward_type": "Payout scheme",
+  "offline": "offline",
+  "currency": "Currency",
+  "theme": "Theme",
+  "theme_dark": "Dark",
+  "theme_light": "Light",
+  "theme_system": "System",
+  "search": "Search",
+  "logout": "Log out",
+  "no_activity": "No activity for this address on k1pool.",
+  "load_error": "Failed to load data. Check your connection.",
+  "retry": "Retry",
+  "test_accounts": "Test accounts",
+  "wallet_address": "Wallet address",
+  "login_title": "k1pool mining stats",
+  "workers_online_count": "{count} online",
+  "@workers_online_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "updated_at": "Updated at {time}",
+  "@updated_at": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "network": "Network",
+  "network_hashrate": "Network hashrate",
+  "block_height": "Block height",
+  "block_time": "Block time",
+  "last_block": "Last block",
+  "blocks_found": "Blocks found",
+  "pool_luck": "Pool luck",
+  "effort": "Effort",
+  "last_blocks": "Recent blocks",
+  "status_confirmed": "Confirmed",
+  "status_immature": "Unconfirmed",
+  "status_orphan": "Orphan",
+  "tab_earnings": "Earnings",
+  "tab_workers": "Workers",
+  "tab_rewards": "Rewards",
+  "pool_hashrate_5d": "Pool hashrate, 5 days",
+  "ago_just_now": "just now",
+  "last_blocks_count": "Last {count} blocks",
+  "@last_blocks_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ago_minutes": "{count} min ago",
+  "@ago_minutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ago_hours": "{count} h ago",
+  "@ago_hours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ago_days": "{count} d ago",
+  "@ago_days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "seconds_short": "{value} s",
+  "@seconds_short": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "no_rewards": "No recent rewards",
+  "total_balance": "Total balance",
+  "view_in_explorer": "View in explorer",
+  "appearance": "Appearance",
+  "account": "Account",
+  "preferences": "App",
+  "support": "Support",
+  "copied": "Address copied",
+  "no_active_workers": "No active workers",
+  "no_active_workers_desc": "Worker statistics will appear here when mining starts.",
+  "no_rewards_desc": "Rewards will appear once the pool finds blocks with your shares.",
+  "couldnt_refresh": "Couldn't refresh data",
+  "unable_to_load": "Unable to load mining statistics",
+  "unable_to_load_desc": "Check your connection and try again.",
+  "last_updated": "Last updated {time}",
+  "@last_updated": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "trend_30d": "30d trend",
+  "try_demo": "Try demo mode",
+  "demo_badge": "DEMO",
+  "demo_wallet": "Demo wallet",
+  "demo_hint": "Sample data to preview the app",
+  "exit_demo": "Exit demo mode",
+  "demo_login_hint": "Not mining yet? See how it looks with sample data.",
+  "update_required_title": "Update required",
+  "update_required_text": "This version is no longer supported. Install the latest version to continue.",
+  "update_button": "Update",
+  "update_available": "A new version is available",
+  "maintenance_title": "Under maintenance",
+  "maintenance_text": "Pool data is temporarily unavailable. Please try again later.",
+  "promo_default_label": "Sponsored",
+  "promo_default_cta": "Learn more",
+  "partial_refresh": "Some coins didn't refresh",
+  "workers_online_of": "{online}/{total} online",
+  "@workers_online_of": {
+    "placeholders": {
+      "online": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "next_payout": "Next payout",
+  "payout_with_next_run": "With the next payout",
+  "payout_in_hours": "in ≈ {count} h",
+  "@payout_in_hours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "payout_in_days": "in ≈ {count} d",
+  "@payout_in_days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "payout_progress": "{amount} of {threshold}",
+  "@payout_progress": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "threshold": {
+        "type": "String"
+      }
+    }
+  },
+  "payout_no_earnings": "No earnings in 24 h",
+  "payout_over_year": "in over a year",
+  "widget_sign_in": "Sign in to K1TOOL to see your balance",
+  "logout_confirm_title": "Log out?",
+  "logout_confirm_message": "To see your stats again, you'll need to enter your wallet address.",
+  "cancel": "Cancel",
+  "copy_address": "Copy address",
+  "chart_average": "avg {value}",
+  "chart_period_days": "{count}D",
+  "chart_summary": "{period}: low {min}, high {max}, change {change}",
+  "chart_summary_change": "{period}: change {change}",
+  "pool_your_hashrate": "Your hashrate",
+  "pool_share": "share {value}",
+  "@pool_share": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_share_semantics": "{value} of the pool hashrate",
+  "@pool_share_semantics": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_luck_pill": "Luck {percent}%",
+  "@pool_luck_pill": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "pool_luck_hint": "Below 100% — the pool is lucky",
+  "pool_luck_lucky": "the pool is lucky",
+  "pool_luck_unlucky": "the pool is unlucky",
+  "pool_no_devices": "You have no devices on {symbol}",
+  "@pool_no_devices": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_devices_offline": "Your {symbol} devices are offline right now",
+  "@pool_devices_offline": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_summary_hashrate": "Pool {value}",
+  "@pool_summary_hashrate": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_miners_count": "{count, plural, one{{count} miner} other{{count} miners}}",
+  "@pool_miners_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pool_last_block_short": "block {ago}",
+  "@pool_last_block_short": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_fee_short": "fee {value}",
+  "@pool_fee_short": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_about": "About the pool",
+  "devices_summary": "{online} of {total} online",
+  "@devices_summary": {
+    "placeholders": {
+      "online": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "devices_offline_pill": "{count} offline",
+  "@devices_offline_pill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "devices_degraded_pill": "{count} degraded",
+  "@devices_degraded_pill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "devices_all_online": "All online",
+  "devices_last_share": "last share {ago}",
+  "@devices_last_share": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "devices_hashrate_drop": "hashrate {percent}% vs 24 h average",
+  "@devices_hashrate_drop": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "devices_status_online": "online",
+  "devices_status_degraded": "hashrate dropped",
+  "devices_updated_ago": "Updated {ago}",
+  "@devices_updated_ago": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "devices_empty_title": "No workers yet",
+  "devices_empty_desc": "Workers will appear here once they start sending shares to k1pool.",
+  "devices_bar_semantics": "{online} online, {offline} offline",
+  "@devices_bar_semantics": {
+    "placeholders": {
+      "online": {
+        "type": "int"
+      },
+      "offline": {
+        "type": "int"
+      }
+    }
+  },
+  "coin_price": "Price",
+  "reward_details": "Reward",
+  "block_in_explorer": "Open block in explorer",
+  "hud_no_devices": "No devices",
+  "hud_devices_online": "{online} of {total} devices online",
+  "@hud_devices_online": {
+    "placeholders": {
+      "online": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ago_seconds": "{count} s ago",
+  "@ago_seconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "data_stale": "Data is out of date · {ago}",
+  "@data_stale": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "updated_ago": "Updated {ago}",
+  "@updated_ago": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "worker_offline_for": "{name} offline for {duration}",
+  "@worker_offline_for": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "worker_offline": "{name} is offline",
+  "@worker_offline": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "workers_offline_count": "{count, plural, one{{count} device offline} other{{count} devices offline}}",
+  "@workers_offline_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "duration_minutes": "{count} min",
+  "@duration_minutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "duration_hours": "{count} h",
+  "@duration_hours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "duration_days": "{count} d",
+  "@duration_days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vs_yesterday": "{percent} vs yesterday",
+  "@vs_yesterday": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "income_trend_30d": "Income · 30 d",
+  "avg_daily_income": "Daily income · 7-day average",
+  "per_month_estimate": "≈ {amount} a month",
+  "@per_month_estimate": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "balance_inline": "Balance {amount}",
+  "@balance_inline": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "upcoming_payouts": "Upcoming payouts",
+  "pool_threshold": "pool threshold",
+  "hud_updated": "updated {ago}",
+  "hud_stale": "data out of date · {ago}"
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name" translatable="false">K1TOOL</string>
+    <string name="widget_description">Balance, earnings and workers at a glance.</string>
+    <string name="widget_sign_in">Sign in to K1TOOL to see your balance</string>
+    <dimen name="widget_radius">20dp</dimen>
+    <dimen name="widget_padding">14dp</dimen>
+
+    <style name="WidgetCoinRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">3dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:visibility">gone</item>
+    </style>
+
+    <!-- Тикер не шире 56 dp (COIN_SYMBOL_MAX_DP в K1ToolWidgetProvider):
+         длинный сокращается многоточием, место остаётся сумме. -->
+    <style name="WidgetCoinSymbol">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxWidth">56dp</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/widget_text_secondary</item>
+    </style>
+
+    <style name="WidgetCoinValue">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">6dp</item>
+        <item name="android:gravity">end</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/widget_text_primary</item>
+    </style>
+</resources>

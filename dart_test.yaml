@@ -1,0 +1,3 @@
+tags:
+  golden:
+    skip: "Скриншоты: flutter test --tags golden --update-goldens test/golden"

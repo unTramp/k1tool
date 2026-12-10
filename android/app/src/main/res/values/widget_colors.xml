@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Цвета виджета — AppPalette (lib/style/theme.dart), светлая тема.
+     Тёмная — в values-night: виджет следует теме устройства. -->
+<resources>
+    <color name="widget_background">#FFFFFF</color>
+    <color name="widget_text_primary">#0E1116</color>
+    <color name="widget_text_secondary">#4A5059</color>
+    <color name="widget_text_tertiary">#686E78</color>
+    <color name="widget_accent">#0E7D73</color>
+    <color name="widget_positive">#1A7F37</color>
+    <color name="widget_negative">#D42A30</color>
+    <color name="widget_warning">#9A6700</color>
+    <color name="widget_hairline">#14000000</color>
+</resources>

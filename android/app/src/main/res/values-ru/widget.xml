@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">Баланс, доход и аппараты одним взглядом.</string>
+    <string name="widget_sign_in">Войдите в K1TOOL, чтобы видеть баланс</string>
+</resources>

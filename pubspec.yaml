@@ -1,0 +1,73 @@
+name: wallet
+description: K1TOOL — mining monitor for the k1pool mining pool.
+
+publish_to: 'none'
+
+version: 2.1.1+203
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Состояние и навигация
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.0
+  go_router: ^14.2.0
+
+  # Данные
+  dio: ^5.1.1
+  shared_preferences: ^2.0.18
+  path_provider: ^2.1.0
+  intl: ^0.20.2
+  package_info_plus: ^10.2.1  # номер сборки для проверки обновлений
+
+  # UI
+  cupertino_icons: ^1.0.2
+  cached_network_image: ^3.3.1
+  fl_chart: ^1.2.0
+  flutter_native_splash: ^2.3.10
+  url_launcher: ^6.3.0
+  home_widget: ^0.10.0
+  in_app_review: ^2.0.12  # системное окно оценки и страница в магазине
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  # Генерация иконки: dart run flutter_launcher_icons
+  flutter_launcher_icons: ^0.13.1
+
+# Заставка всегда тёмная — как тема приложения по умолчанию, без белой вспышки.
+# После изменений: dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#0A0D12"
+  # Иконка приложения по центру: та же, что на главном экране телефона.
+  image: assets/splash/splash-icon.png
+  android_12:
+    color: "#0A0D12"
+    # Android 12+ показывает картинку в круге — иконка вписана в него.
+    image: assets/splash/splash-icon-android12.png
+    icon_background_color: "#0A0D12"
+  web: false
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  # В приложении используются только логотипы; иконка и заставка
+  # генерируются в нативные ресурсы отдельными инструментами.
+  assets:
+    - assets/logo/k1tool-dark.png
+    - assets/logo/k1tool-light.png
+    - assets/logo/k1tool-icon.png
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21

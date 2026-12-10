@@ -1,0 +1,556 @@
+{
+  "settings": "Настройки",
+  "submit": "Войти",
+  "enter_wallet": "Введите ваш Kr_wallet",
+  "total_paid": "Выплачено",
+  "estimated_daily": "Монет в день",
+  "workers": "Аппараты",
+  "hashrate": "Хешрейт",
+  "hashrate_24": "24 часа",
+  "current_hashrate": "Текущий",
+  "average_hashrate": "Средний",
+  "net_difficulty": "Сложность сети",
+  "miners_online": "Майнеры онлайн",
+  "time": "Время",
+  "privacy_message_first": "Нажимая кнопку «Войти», вы принимаете ",
+  "terms_conditions_privacy": "Пользовательское соглашение и Политику конфиденциальности",
+  "pool_hashrate": "Хешрейт пула",
+  "documents": "Документация",
+  "account_change": "Сменить аккаунт",
+  "join_the_community": "Перейти в сообщество",
+  "rate_app": "Оценить приложение",
+  "@rate_app": {
+    "description": "Settings → Support: opens the app page in the App Store / Google Play"
+  },
+  "about_developer": "О разработчике",
+  "@about_developer": {
+    "description": "Settings: section header with a short note from the developer and an Instagram link"
+  },
+  "about_developer_text": "Доброго майнинга, друзья! ⛏ Кроме K1TOOL я пишу музыку, скоро будет новый контент. Если интересно — буду рад вам!",
+  "app_version": "Версия приложения: {version}",
+  "@app_version": {
+    "description": "Settings footer, e.g. 2.0.1 (202)",
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "new_badge": "новое",
+  "@new_badge": {
+    "description": "VoiceOver hint for the dot on the Settings tab"
+  },
+  "dont_have_account": "Нет аккаунта? ",
+  "sign_up_now": "Зарегистрироваться",
+  "portfolio": "Портфель",
+  "earned_24h": "За 24 часа",
+  "coins": "Монеты",
+  "pending": "К выплате",
+  "immature": "В ожидании",
+  "period_1h": "1 час",
+  "period_12h": "12 часов",
+  "period_24h": "24 часа",
+  "period_today": "Сегодня",
+  "period_yesterday": "Вчера",
+  "period_7d": "7 дней",
+  "period_30d": "30 дней",
+  "daily_earnings": "Доход по дням",
+  "block": "Блок",
+  "luck": "Удача",
+  "show_more": "Показать ещё",
+  "pool": "Пул",
+  "pool_fee": "Комиссия",
+  "reward_type": "Тип выплат",
+  "offline": "не в сети",
+  "currency": "Валюта",
+  "theme": "Тема",
+  "theme_dark": "Тёмная",
+  "theme_light": "Светлая",
+  "theme_system": "Системная",
+  "search": "Поиск",
+  "logout": "Выйти",
+  "no_activity": "По этому адресу нет активности в пулах k1pool.",
+  "load_error": "Не удалось загрузить данные. Проверьте соединение.",
+  "retry": "Повторить",
+  "test_accounts": "Тестовые аккаунты",
+  "wallet_address": "Адрес кошелька",
+  "login_title": "Статистика майнинга k1pool",
+  "workers_online_count": "{count} онлайн",
+  "@workers_online_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "updated_at": "Обновлено в {time}",
+  "@updated_at": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "network": "Сеть",
+  "network_hashrate": "Хешрейт сети",
+  "block_height": "Высота блока",
+  "block_time": "Время блока",
+  "last_block": "Последний блок",
+  "blocks_found": "Найдено блоков",
+  "pool_luck": "Удача пула",
+  "effort": "Усилие",
+  "last_blocks": "Последние блоки",
+  "status_confirmed": "Подтверждён",
+  "status_immature": "Не подтверждён",
+  "status_orphan": "Сирота",
+  "tab_earnings": "Доход",
+  "tab_workers": "Аппараты",
+  "tab_rewards": "Награды",
+  "pool_hashrate_5d": "Хешрейт пула, 5 дней",
+  "ago_just_now": "только что",
+  "last_blocks_count": "Последние {count} блоков",
+  "@last_blocks_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ago_minutes": "{count} мин назад",
+  "@ago_minutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ago_hours": "{count} ч назад",
+  "@ago_hours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ago_days": "{count} дн назад",
+  "@ago_days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "seconds_short": "{value} с",
+  "@seconds_short": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "no_rewards": "Наград за последнее время нет",
+  "total_balance": "Общий баланс",
+  "view_in_explorer": "Открыть в эксплорере",
+  "appearance": "Оформление",
+  "account": "Аккаунт",
+  "preferences": "Приложение",
+  "support": "Поддержка",
+  "copied": "Адрес скопирован",
+  "no_active_workers": "Нет активных аппаратов",
+  "no_active_workers_desc": "Статистика по аппаратам появится, когда начнётся майнинг.",
+  "no_rewards_desc": "Награды появятся после того, как пул найдёт блоки с вашим участием.",
+  "couldnt_refresh": "Не удалось обновить данные",
+  "unable_to_load": "Не удалось загрузить статистику",
+  "unable_to_load_desc": "Проверьте соединение и попробуйте ещё раз.",
+  "last_updated": "Обновлено в {time}",
+  "@last_updated": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "trend_30d": "Тренд 30 дн.",
+  "try_demo": "Попробовать демо-режим",
+  "demo_badge": "ДЕМО",
+  "demo_wallet": "Демо-кошелёк",
+  "demo_hint": "Пример данных, чтобы познакомиться с приложением",
+  "exit_demo": "Выйти из демо-режима",
+  "demo_login_hint": "Ещё не майните? Посмотрите, как всё выглядит, на примере данных.",
+  "update_required_title": "Нужно обновить приложение",
+  "update_required_text": "Эта версия больше не поддерживается. Установите последнюю версию, чтобы продолжить.",
+  "update_button": "Обновить",
+  "update_available": "Доступна новая версия",
+  "maintenance_title": "Технические работы",
+  "maintenance_text": "Данные пула временно недоступны. Попробуйте чуть позже.",
+  "promo_default_label": "Реклама",
+  "promo_default_cta": "Подробнее",
+  "partial_refresh": "Часть монет не обновилась",
+  "workers_online_of": "{online}/{total} в сети",
+  "@workers_online_of": {
+    "placeholders": {
+      "online": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "next_payout": "До выплаты",
+  "payout_with_next_run": "В ближайшую выплату",
+  "payout_in_hours": "≈ {count} ч",
+  "@payout_in_hours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "payout_in_days": "≈ {count} дн.",
+  "@payout_in_days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "payout_progress": "{amount} из {threshold}",
+  "@payout_progress": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "threshold": {
+        "type": "String"
+      }
+    }
+  },
+  "payout_no_earnings": "Нет дохода за 24 ч",
+  "payout_over_year": "больше года",
+  "widget_sign_in": "Войдите в K1TOOL, чтобы видеть баланс",
+  "logout_confirm_title": "Выйти из аккаунта?",
+  "logout_confirm_message": "Чтобы снова увидеть статистику, нужно будет ввести адрес кошелька.",
+  "cancel": "Отмена",
+  "copy_address": "Скопировать адрес",
+  "chart_average": "сред. {value}",
+  "@chart_average": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "chart_period_days": "{count}Д",
+  "@chart_period_days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chart_summary": "{period}: минимум {min}, максимум {max}, изменение {change}",
+  "@chart_summary": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      },
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      },
+      "change": {
+        "type": "String"
+      }
+    }
+  },
+  "chart_summary_change": "{period}: изменение {change}",
+  "@chart_summary_change": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      },
+      "change": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_your_hashrate": "Ваш хешрейт",
+  "pool_share": "доля {value}",
+  "@pool_share": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_share_semantics": "{value} хешрейта пула",
+  "@pool_share_semantics": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_luck_pill": "Удача {percent}%",
+  "@pool_luck_pill": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "pool_luck_hint": "Ниже 100% — пулу везёт",
+  "pool_luck_lucky": "пулу везёт",
+  "pool_luck_unlucky": "пулу не везёт",
+  "pool_no_devices": "У вас нет аппаратов на {symbol}",
+  "@pool_no_devices": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_devices_offline": "Ваши аппараты на {symbol} сейчас не в сети",
+  "@pool_devices_offline": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_summary_hashrate": "Пул {value}",
+  "@pool_summary_hashrate": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_miners_count": "{count, plural, one{{count} майнер} few{{count} майнера} many{{count} майнеров} other{{count} майнера}}",
+  "@pool_miners_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pool_last_block_short": "блок {ago}",
+  "@pool_last_block_short": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_fee_short": "комиссия {value}",
+  "@pool_fee_short": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pool_about": "О пуле",
+  "devices_summary": "{online} из {total} в сети",
+  "@devices_summary": {
+    "placeholders": {
+      "online": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "devices_offline_pill": "{count} не в сети",
+  "@devices_offline_pill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "devices_degraded_pill": "{count} с просадкой",
+  "@devices_degraded_pill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "devices_all_online": "Все в сети",
+  "devices_last_share": "последняя шара {ago}",
+  "@devices_last_share": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "devices_hashrate_drop": "хешрейт {percent}% к среднему за 24 ч",
+  "@devices_hashrate_drop": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "devices_status_online": "в сети",
+  "devices_status_degraded": "хешрейт просел",
+  "devices_updated_ago": "Обновлено {ago}",
+  "@devices_updated_ago": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "devices_empty_title": "Аппаратов пока нет",
+  "devices_empty_desc": "Аппараты появятся здесь, когда начнут отправлять шары на k1pool.",
+  "devices_bar_semantics": "{online} в сети, {offline} не в сети",
+  "@devices_bar_semantics": {
+    "placeholders": {
+      "online": {
+        "type": "int"
+      },
+      "offline": {
+        "type": "int"
+      }
+    }
+  },
+  "coin_price": "Цена",
+  "reward_details": "Награда",
+  "block_in_explorer": "Открыть блок в эксплорере",
+  "hud_no_devices": "Нет аппаратов",
+  "hud_devices_online": "{online} из {total} аппаратов онлайн",
+  "@hud_devices_online": {
+    "placeholders": {
+      "online": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ago_seconds": "{count} с назад",
+  "@ago_seconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "data_stale": "Данные устарели · {ago}",
+  "@data_stale": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "updated_ago": "Обновлено {ago}",
+  "@updated_ago": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "worker_offline_for": "{name} не на связи {duration}",
+  "@worker_offline_for": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "worker_offline": "{name} не на связи",
+  "@worker_offline": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "workers_offline_count": "{count, plural, one{{count} аппарат не на связи} few{{count} аппарата не на связи} other{{count} аппаратов не на связи}}",
+  "@workers_offline_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "duration_minutes": "{count} мин",
+  "@duration_minutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "duration_hours": "{count} ч",
+  "@duration_hours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "duration_days": "{count} дн.",
+  "@duration_days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "vs_yesterday": "{percent} к вчера",
+  "@vs_yesterday": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "income_trend_30d": "Доход · 30 дн.",
+  "avg_daily_income": "Доход в день · по 7 дням",
+  "per_month_estimate": "≈ {amount} в месяц",
+  "@per_month_estimate": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "balance_inline": "Баланс {amount}",
+  "@balance_inline": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "upcoming_payouts": "Ближайшие выплаты",
+  "pool_threshold": "порог пула",
+  "hud_updated": "обновлено {ago}",
+  "hud_stale": "данные устарели · {ago}",
+  "@hud_updated": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "@hud_stale": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  }
+}
