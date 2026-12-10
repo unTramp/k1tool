@@ -36,6 +36,10 @@ This repository is a public snapshot of the production code (version 2.1.1),
 published as a portfolio piece. Signing keys and store credentials are not
 included.
 
+Development happens in a private repository (90 commits since the Flutter
+rewrite in September 2026); its history is not published because it contains
+internal notes and test data. The first versions of the app date back to 2023.
+
 **Highlights**
 
 - Flutter · BLoC · go_router · Dio, clean split of formulas (`lib/model/`)
